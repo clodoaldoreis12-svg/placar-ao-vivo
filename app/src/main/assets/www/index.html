@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Reis Placar</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="appbar">
+    <div class="brand"><span class="brand-dot"></span>Reis <b>Placar</b></div>
+    <span id="updated" class="updated"></span>
+    <button class="icon" data-refresh="1" aria-label="Atualizar">↻</button>
+    <button class="icon" data-open="settings" aria-label="Ajustes">⚙</button>
+  </header>
+
+  <main>
+    <section id="view-hoje">
+      <div class="datebar">
+        <button data-day="-1" aria-label="Dia anterior">‹</button>
+        <button id="datelabel" class="dlabel" data-day="0">Hoje</button>
+        <button data-day="1" aria-label="Próximo dia">›</button>
+      </div>
+      <div id="chips" class="chips"></div>
+      <div id="pull" class="pull"><span>↓ solte para atualizar</span></div>
+      <div id="list"></div>
+    </section>
+
+    <section id="view-ligas" hidden>
+      <div class="search"><input id="ligas-search" type="search" placeholder="Buscar competição…" autocomplete="off"></div>
+      <div id="ligas-list"></div>
+    </section>
+  </main>
+
+  <nav class="tabbar">
+    <button data-tab="hoje" class="on"><span class="ti">●</span>Hoje</button>
+    <button data-tab="ligas"><span class="ti">🏆</span>Ligas</button>
+  </nav>
+
+  <div id="ov-match" class="overlay"></div>
+  <div id="ov-league" class="overlay"></div>
+  <div id="ov-settings" class="overlay"></div>
+
+  <script src="config.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

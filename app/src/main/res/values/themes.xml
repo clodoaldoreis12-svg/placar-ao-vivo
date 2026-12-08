@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="preto">#000000</color>
+    <color name="laranja">#FF7A00</color>
+
+    <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/preto</item>
+        <item name="android:statusBarColor">@color/preto</item>
+        <item name="android:navigationBarColor">@color/preto</item>
+        <item name="android:colorAccent">@color/laranja</item>
+        <item name="android:colorPrimary">@color/preto</item>
+        <item name="android:colorPrimaryDark">@color/preto</item>
+    </style>
+</resources>
